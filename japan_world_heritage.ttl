@@ -1,0 +1,87 @@
+@prefix ex: <http://example.org/worldheritage/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:site001 a ex:WorldHeritageSite ;
+    rdfs:label "法隆寺地域の仏教建造物"@ja ;
+    ex:category "文化遺産"@ja ;
+    ex:inscriptionYear "1993"^^xsd:gYear ;
+    ex:prefecture "奈良県"@ja ;
+    schema1:name "Buddhist Monuments in the Horyu-ji Area"@en ;
+    owl:sameAs wdt:Q205306 .
+
+ex:site002 a ex:WorldHeritageSite ;
+    rdfs:label "姫路城"@ja ;
+    ex:category "文化遺産"@ja ;
+    ex:inscriptionYear "1993"^^xsd:gYear ;
+    ex:prefecture "兵庫県"@ja ;
+    schema1:name "Himeji-jo"@en ;
+    owl:sameAs wdt:Q188266 .
+
+ex:site003 a ex:WorldHeritageSite ;
+    rdfs:label "屋久島"@ja ;
+    ex:category "自然遺産"@ja ;
+    ex:inscriptionYear "1993"^^xsd:gYear ;
+    ex:prefecture "鹿児島県"@ja ;
+    schema1:name "Yakushima"@en ;
+    owl:sameAs wdt:Q204746 .
+
+ex:site004 a ex:WorldHeritageSite ;
+    rdfs:label "白神山地"@ja ;
+    ex:category "自然遺産"@ja ;
+    ex:inscriptionYear "1993"^^xsd:gYear ;
+    ex:prefecture "青森県・秋田県"@ja ;
+    schema1:name "Shirakami-Sanchi"@en ;
+    owl:sameAs wdt:Q501684 .
+
+ex:site005 a ex:WorldHeritageSite ;
+    rdfs:label "古都京都の文化財"@ja ;
+    ex:category "文化遺産"@ja ;
+    ex:inscriptionYear "1994"^^xsd:gYear ;
+    ex:prefecture "京都府・滋賀県"@ja ;
+    schema1:name "Historic Monuments of Ancient Kyoto"@en ;
+    owl:sameAs wdt:Q875346 .
+
+ex:site006 a ex:WorldHeritageSite ;
+    rdfs:label "原爆ドーム"@ja ;
+    ex:category "文化遺産"@ja ;
+    ex:inscriptionYear "1996"^^xsd:gYear ;
+    ex:prefecture "広島県"@ja ;
+    schema1:name "Hiroshima Peace Memorial (Genbaku Dome)"@en ;
+    owl:sameAs wdt:Q205318 .
+
+ex:site007 a ex:WorldHeritageSite ;
+    rdfs:label "厳島神社"@ja ;
+    ex:category "文化遺産"@ja ;
+    ex:inscriptionYear "1996"^^xsd:gYear ;
+    ex:prefecture "広島県"@ja ;
+    schema1:name "Itsukushima Shinto Shrine"@en ;
+    owl:sameAs wdt:Q205325 .
+
+ex:site008 a ex:WorldHeritageSite ;
+    rdfs:label "日光の社寺"@ja ;
+    ex:category "文化遺産"@ja ;
+    ex:inscriptionYear "1999"^^xsd:gYear ;
+    ex:prefecture "栃木県"@ja ;
+    schema1:name "Shrines and Temples of Nikko"@en ;
+    owl:sameAs wdt:Q878343 .
+
+ex:site009 a ex:WorldHeritageSite ;
+    rdfs:label "富士山―信仰の対象と芸術の源泉"@ja ;
+    ex:category "文化遺産"@ja ;
+    ex:inscriptionYear "2013"^^xsd:gYear ;
+    ex:prefecture "静岡県・山梨県"@ja ;
+    schema1:name "Fujisan, sacred place and source of artistic inspiration"@en ;
+    owl:sameAs wdt:Q39231 .
+
+ex:site010 a ex:WorldHeritageSite ;
+    rdfs:label "知床"@ja ;
+    ex:category "自然遺産"@ja ;
+    ex:inscriptionYear "2005"^^xsd:gYear ;
+    ex:prefecture "北海道"@ja ;
+    schema1:name "Shiretoko"@en ;
+    owl:sameAs wdt:Q1138290 .
+
